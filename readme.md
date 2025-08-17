@@ -2,6 +2,9 @@
 
 A sophisticated web-based virtual try-on system featuring **Real Google Cloud Imagen 3 AI integration** with the complete pipeline: **Zero-shot Object Detection**, **ROI Key Points**, **Segmentation Mask**, and **Real AI Generate & Inpaint**.
 
+![Screenshot.png](static/img/Screenshot.png)
+![Screenshot_2.png](static/img/Screenshot_2.png)
+
 ## 🤖 **Real AI Integration**
 
 This application now supports **Real Imagen 3 API** for photorealistic clothing generation and inpainting!
